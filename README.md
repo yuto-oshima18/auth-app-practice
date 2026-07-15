@@ -20,6 +20,7 @@ COACHTECH Laravel基礎 「10-1-6: 認証機能 - ハンズオン演習」にて
 - ②sailコマンドによるコンテナ状態確認(sail ps)
 - ③http://localhost/registerへアクセス
 - ④下記要件を満たしていることを確認し、各ページが表示されることも確認
+- (tests/Browser/screenshotsへ証跡格納済)
 - 　・/registerでユーザー登録ができる
 - 　・/loginでログインができる
 - 　・ユーザー登録後、ダッシュボードにリダイレクトされる
