@@ -1,7 +1,7 @@
 # auth-app-practice
 
 ## 概要
-COACHTECH Laravel基礎 「10-1-6: 認証機能 - ハンズオン演習」にて作成
+COACHTECH Laravel実践 「10-1-6: 認証機能 - ハンズオン演習」にて作成
 
 ## 使用技術
 - PHP 8.5.8
